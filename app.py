@@ -81,6 +81,39 @@ st.markdown(
             background-color: #374151; color: #d1d5db;
             padding: 4px 12px; border-radius: 20px; font-weight: 600;
         }
+                .stApp {
+            background-color: #0b0f19;
+            color: #e2e8f0;
+        }
+        /* Darken Streamlit's top toolbar so icons/buttons match the theme */
+        header[data-testid="stHeader"] {
+            background-color: #0b0f19 !important;
+            border-bottom: 1px solid #1f2937;
+        }
+        header[data-testid="stHeader"] * {
+            color: #e2e8f0 !important;
+        }
+        /* Prevent main title from clipping under the top bar */
+        .block-container {
+            padding-top: 3.5rem !important;
+        }
+        h1, [data-testid="stHeading"] h1 {
+            color: #f8fafc !important;
+            font-size: 2.2rem !important;
+            font-weight: 700 !important;
+            line-height: 1.25 !important;
+            margin-top: 0.25rem !important;
+        }
+                /* Force st.metric labels and values to crisp white */
+        [data-testid="stMetricLabel"],
+        [data-testid="stMetricLabel"] * {
+            color: #f8fafc !important;
+        }
+        [data-testid="stMetricValue"],
+        [data-testid="stMetricValue"] * {
+            color: #ffffff !important;
+        }
+
     </style>
 
     """,
