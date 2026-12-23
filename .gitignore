@@ -1,0 +1,24 @@
+# Environment variables & secrets
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Generated reports
+reports/*.csv
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
